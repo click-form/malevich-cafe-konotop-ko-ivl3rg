@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Malevich Cafe Konotop</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">Malevich Cafe Konotop</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+        <a href="about.html" class="nav-link active" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" class="nav-link" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+        <a href="booking.html" class="btn-booking-nav" data-i18n="nav_booking">Бронювання</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <span class="section-num">02</span>
+      <h1 data-i18n="about_title">Про Malevich Cafe Konotop</h1>
+    </section>
+
+    <section class="about-editorial">
+      <div class="about-grid">
+        <div class="about-text-content">
+          <p data-i18n="about_p1">Malevich Cafe Konotop — це міський заклад у категорії «Кафе», що функціонує за адресою Р60, 12 у Конотопі Сумської області. Організаційна структура закладу передбачає обслуговування відвідувачів у залі, а також надання послуг з видачі замовлених страв із собою.</p>
+          <p data-i18n="about_p2">Графік роботи кафе охоплює весь день — з 10:00 до 23:00 без вихідних днів. Такий режим дозволяє приймати гостей під час ранкових сніданків, денних обідніх перерв, а також увечері. Заклад має власну посадову зону та забезпечує умови для людей у колісних кріслах завдяки облаштованому входу.</p>
+          <p data-i18n="about_p3">Загальний публічний рейтинг Malevich Cafe Konotop на карті Google Maps становить 4.2 бали з 5 на основі 428 відгуків користувачів. Серед позицій, які згадують відвідувачі у відгуках, є борщ, сирнички, деруни, а також вибір кавових напоїв та десертів. Офіційний ціновий рівень закладу знаходиться у межах 1–800 ₴.</p>
+        </div>
+        <div class="about-media">
+          <figure class="about-figure">
+            <img src="images/photo-02.png" alt="Інтер'єр закладу Malevich Cafe Konotop" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 data-i18n="about_reviews_heading">Оцінки та відгуки відвідувачів</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <blockquote data-i18n="review_1_text">«Рекомендую! Кава чудова!»</blockquote>
+          <span class="review-source" data-i18n="review_tag">Відгук з Google Maps</span>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <blockquote data-i18n="review_2_text">«Дуже швидка подача, порції великі, дуже смачно! Ціни доступні. Дякуємо!»</blockquote>
+          <span class="review-source" data-i18n="review_tag">Відгук з Google Maps</span>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <blockquote data-i18n="review_3_text">«Гарна подача, смачна їжа та доступні ціни.»</blockquote>
+          <span class="review-source" data-i18n="review_tag">Відгук з Google Maps</span>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <blockquote data-i18n="review_4_text">«Була в кафе Malevich, все сподобалось, спокійно.»</blockquote>
+          <span class="review-source" data-i18n="review_tag">Відгук з Google Maps</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-brand">Malevich Cafe Konotop</span>
+        <p data-i18n="footer_address">Р60, 12, Конотоп, Сумська область, Україна, 41615</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-heading" data-i18n="footer_nav_heading">Навігація</span>
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-heading" data-i18n="footer_phone_heading">Телефон</span>
+        <a href="tel:+380980558286">+380 98 055 8286</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; Malevich Cafe Konotop. <span data-i18n="footer_rights">Усі права захищено.</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
